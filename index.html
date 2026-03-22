@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linear Regression - Funny Explanation</title>
+<style>
+body { font-family: Arial, sans-serif; background: #111; color: #fff; padding: 20px; }
+h1, h2 { color: #00ffcc; }
+.container { max-width: 900px; margin: auto; }
+.code { background: #222; padding: 15px; border-radius: 10px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { border: 1px solid #555; padding: 10px; text-align: center; }
+th { background: #00ffcc; color: #000; }
+.highlight { color: #ffcc00; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>🎯 Linear Regression — Parul University “Love Story” Version</h1>
+
+<p>Imagine Parul University hostel life.</p>
+
+<p>There’s one guy:<br>👉 <b>Rohit</b> (full desperate mode 😭)</p>
+
+<p>And one girl:<br>👉 <b>Priya</b> (mood unpredictable like semester results)</p>
+
+<h2>🔥 Problem Statement (Very Important 😏)</h2>
+
+<p>Rohit wants to predict:</p>
+
+<p class="highlight">“Kitna effort daalne se Priya impress hogi?”</p>
+
+<p>Effort = number of:</p>
+<ul>
+<li>chocolates 🍫</li>
+<li>texts 📱</li>
+<li>late night calls 🌙</li>
+</ul>
+
+<p>Output =<br>👉 “Probability of getting attention 😏”</p>
+
+<h2>📊 Data</h2>
+
+<table>
+<tr><th>Effort (X)</th><th>Attention (Y)</th></tr>
+<tr><td>1</td><td>2</td></tr>
+<tr><td>2</td><td>3</td></tr>
+<tr><td>3</td><td>5</td></tr>
+<tr><td>4</td><td>4</td></tr>
+<tr><td>5</td><td>6</td></tr>
+</table>
+
+<p>Rohit ka dimaag:<br>👉 “Yaar ek formula mil jaaye jisse future predict kar saku 😭”</p>
+
+<h2>💡 Linear Regression Concept</h2>
+
+<p>We try to draw a straight line:</p>
+
+<p class="highlight">Y = mX + c</p>
+
+<ul>
+<li><b>m</b> = slope (kitna effort → kitna result 😏)</li>
+<li><b>c</b> = starting point (without effort bhi kuch milta hai kya?)</li>
+</ul>
+
+<h2>🧠 Intuition (Non-Veg Style 😏)</h2>
+
+<ul>
+<li>Agar m high hai → thoda effort = zyada result 😏🔥</li>
+<li>Agar m low hai → bhai tu friendzone me hi marega 😭</li>
+<li>Agar c high hai → bina effort bhi interest 😏</li>
+</ul>
+
+<h2>🧮 Maths</h2>
+
+<p class="highlight">m = (nΣXY - ΣXΣY) / (nΣX² - (ΣX)²)</p>
+<p class="highlight">c = (ΣY - mΣX) / n</p>
+
+<h2>🐍 Python Code</h2>
+
+<div class="code">
+<pre>
+# Data: Effort vs Attention
+X = [1, 2, 3, 4, 5]
+Y = [2, 3, 5, 4, 6]
+
+n = len(X)
+
+sum_x = sum(X)
+sum_y = sum(Y)
+
+sum_xy = 0
+sum_x2 = 0
+
+# Calculate sum_xy and sum_x2 manually
+for i in range(n):
+    sum_xy += X[i] * Y[i]
+    sum_x2 += X[i] * X[i]
+
+# Calculate slope (m)
+m = (n * sum_xy - sum_x * sum_y) / (n * sum_x2 - sum_x * sum_x)
+
+# Calculate intercept (c)
+c = (sum_y - m * sum_x) / n
+
+print("Slope (m):", m)
+print("Intercept (c):", c)
+
+# Prediction
+def predict(x):
+    return m * x + c
+
+print("If Rohit puts effort 6:", predict(6))
+</pre>
+</div>
+
+<h2>🤣 Interpretation</h2>
+
+<ul>
+<li>If prediction high → 😏🔥</li>
+<li>If prediction low → 👉 “Bhai tu sirf assignment partner hi rahega 😭”</li>
+</ul>
+
+<h2>💀 Real Life Lesson</h2>
+
+<p>Linear regression is basically:</p>
+
+<p class="highlight">“Past me kitna try kiya → future me kitna chance hai 😏”</p>
+
+<h2>🔥 Ultra Simple Summary</h2>
+
+<ul>
+<li>X = Effort</li>
+<li>Y = Result 😏</li>
+<li>Best line = future prediction machine</li>
+</ul>
+
+<h2>😂 Final Punch</h2>
+
+<p>Rohit learns regression and says:</p>
+
+<p class="highlight">“Ab main data se pyaar karunga… ladkiyon se nahi 😭📊”</p>
+
+</div>
+</body>
+</html>
